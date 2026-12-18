@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Analyst Agent</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1c1c1a; --mute:#6b6b66; --line:#e3e2dd; --accent:#2f5bea; --ok:#1f8a4c; --bad:#c0392b; --warn:#b7791f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16161a; --card:#1f1f24; --ink:#ececea; --mute:#9a9a94; --line:#33333a; --accent:#6d8cff; --ok:#4cc38a; --bad:#ff7a6b; --warn:#e0b050; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:14px 20px; border-bottom:1px solid var(--line); display:flex; gap:12px; align-items:center; flex-wrap:wrap; background:var(--card); }
+  header h1 { font-size:16px; margin:0; font-weight:600; }
+  .badge { font-size:12px; padding:2px 8px; border-radius:99px; border:1px solid var(--line); color:var(--mute); }
+  .badge.demo { color:var(--warn); border-color:var(--warn); }
+  .spacer { flex:1; }
+  button { font:inherit; cursor:pointer; border:1px solid var(--line); background:var(--card); color:var(--ink); padding:6px 12px; border-radius:8px; }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  main { max-width:860px; margin:0 auto; padding:16px 16px 120px; }
+  #tables { font-size:13px; color:var(--mute); margin:4px 0 12px; }
+  .msg { margin:14px 0; }
+  .user { background:var(--accent); color:#fff; padding:8px 12px; border-radius:12px; display:inline-block; max-width:85%; white-space:pre-wrap; }
+  .userwrap { text-align:right; }
+  .answer { background:var(--card); border:1px solid var(--line); padding:12px 14px; border-radius:12px; white-space:pre-wrap; }
+  .trace { border-left:2px solid var(--line); margin:6px 0 6px 6px; padding-left:12px; font-size:13px; color:var(--mute); }
+  .trace .step { margin:6px 0; }
+  .trace code { font:12px ui-monospace,Menlo,Consolas,monospace; background:var(--card); border:1px solid var(--line); padding:1px 5px; border-radius:5px; color:var(--ink); word-break:break-all; }
+  .trace pre { margin:4px 0; font:12px ui-monospace,Menlo,Consolas,monospace; white-space:pre-wrap; word-break:break-all; background:var(--card); border:1px solid var(--line); padding:6px 8px; border-radius:6px; color:var(--ink); max-height:140px; overflow:auto; }
+  .ok { color:var(--ok); } .bad { color:var(--bad); }
+  .approval { border:1px solid var(--warn); background:var(--card); border-radius:10px; padding:10px 12px; margin:8px 0; color:var(--ink); }
+  .approval .row { display:flex; gap:8px; margin-top:8px; }
+  .chartbox { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; margin:8px 0; }
+  .chartbox canvas { max-height:300px; }
+  .err { color:var(--bad); }
+  footer { position:fixed; bottom:0; left:0; right:0; background:var(--card); border-top:1px solid var(--line); padding:12px; }
+  footer form { max-width:860px; margin:0 auto; display:flex; gap:8px; }
+  footer input[type=text] { flex:1; padding:10px 12px; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--ink); font:inherit; }
+  .hint { color:var(--mute); font-size:13px; }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0; }
+  .chips button { font-size:13px; padding:4px 10px; border-radius:99px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Data Analyst Agent</h1>
+  <span id="mode" class="badge">…</span>
+  <span class="spacer"></span>
+  <button id="sampleBtn">Load sample data</button>
+  <button id="uploadBtn">Upload CSV</button>
+  <input id="file" type="file" accept=".csv" hidden>
+  <button id="newBtn">New session</button>
+</header>
+<main>
+  <div id="tables">No data loaded. Upload a CSV or load the sample dataset.</div>
+  <div id="chips" class="chips"></div>
+  <div id="log"></div>
+</main>
+<footer>
+  <form id="form">
+    <input id="q" type="text" placeholder="Ask a question about your data…" autocomplete="off" maxlength="2000">
+    <button class="primary" id="send">Ask</button>
+  </form>
+</footer>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const log = $("log");
+let sessionId = null, busy = false, token = sessionStorage.getItem("token") || "";
+
+const SUGGESTIONS = [
+  "Which region has the lowest revenue, and why might that be?",
+  "Show monthly revenue as a line chart",
+  "Top 5 products by revenue, as a bar chart",
+  "Save a view of revenue by category",
+];
+
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+async function api(path, opts = {}) {
+  opts.headers = Object.assign({}, opts.headers, token ? {"X-Access-Token": token} : {});
+  let r = await fetch(path, opts);
+  if (r.status === 401) {
+    token = prompt("Access token:") || "";
+    sessionStorage.setItem("token", token);
+    opts.headers["X-Access-Token"] = token;
+    r = await fetch(path, opts);
+  }
+  return r;
+}
+
+async function newSession() {
+  const r = await api("/api/session", {method: "POST"});
+  if (!r.ok) { log.innerHTML = '<div class="err">Could not start a session (wrong token?).</div>'; return; }
+  sessionId = (await r.json()).session_id;
+  log.innerHTML = ""; $("tables").textContent = "No data loaded. Upload a CSV or load the sample dataset.";
+  $("chips").innerHTML = "";
+}
+
+function addTable(info) {
+  const el = $("tables");
+  const line = `📄 ${info.table} (${info.rows} rows): ${info.columns.join(", ")}`;
+  el.innerHTML = (el.textContent.startsWith("No data") ? "" : el.innerHTML + "<br>") + esc(line);
+  $("chips").innerHTML = SUGGESTIONS.map(s => `<button type="button">${esc(s)}</button>`).join("");
+  $("chips").querySelectorAll("button").forEach(b => b.onclick = () => { $("q").value = b.textContent; $("form").requestSubmit(); });
+}
+
+$("sampleBtn").onclick = async () => {
+  const r = await api(`/api/sample?session_id=${sessionId}`, {method: "POST"});
+  if (r.ok) addTable(await r.json()); else alert((await r.json()).detail);
+};
+$("uploadBtn").onclick = () => $("file").click();
+$("file").onchange = async () => {
+  const f = $("file").files[0]; if (!f) return;
+  const fd = new FormData(); fd.append("file", f);
+  const r = await api(`/api/upload?session_id=${sessionId}`, {method: "POST", body: fd});
+  const j = await r.json();
+  if (r.ok) addTable(j); else alert(j.detail || "Upload failed");
+  $("file").value = "";
+};
+$("newBtn").onclick = newSession;
+
+function chart(container, c) {
+  const box = document.createElement("div"); box.className = "chartbox";
+  const cv = document.createElement("canvas"); box.appendChild(cv); container.appendChild(box);
+  const palette = ["#2f5bea","#1f8a4c","#e0803a","#9b59b6","#16a2b8","#c0392b","#7f8c8d","#d4a017"];
+  const pie = c.type === "pie";
+  new Chart(cv, {
+    type: c.type,
+    data: c.type === "scatter"
+      ? {datasets: [{label: c.title, data: c.labels.map((x, i) => ({x, y: c.values[i]})), backgroundColor: palette[0]}]}
+      : {labels: c.labels, datasets: [{label: c.y, data: c.values,
+          backgroundColor: pie ? c.labels.map((_, i) => palette[i % palette.length]) : palette[0],
+          borderColor: palette[0], tension: 0.25}]},
+    options: {responsive: true, plugins: {title: {display: true, text: c.title}, legend: {display: pie}}}
+  });
+}
+
+function handle(ev, data, ctx) {
+  const {trace, out} = ctx;
+  if (ev === "thought") {
+    trace.insertAdjacentHTML("beforeend", `<div class="step">💭 ${esc(data.text)}</div>`);
+  } else if (ev === "tool_call") {
+    const arg = data.input.sql ? `<pre>${esc(data.input.sql)}</pre>` :
+      Object.keys(data.input).length ? ` <code>${esc(JSON.stringify(data.input))}</code>` : "";
+    trace.insertAdjacentHTML("beforeend", `<div class="step" id="c-${data.id}">🔧 <b>${esc(data.name)}</b>${arg}<div class="res"></div></div>`);
+  } else if (ev === "tool_result") {
+    const el = document.querySelector(`#c-${data.id} .res`);
+    if (el) el.innerHTML = `<span class="${data.ok ? "ok" : "bad"}">${data.ok ? "✓" : "✗"}</span> ${esc(data.preview).slice(0, 400)}`;
+  } else if (ev === "chart") {
+    chart(out, data);
+  } else if (ev === "approval_required") {
+    const box = document.createElement("div"); box.className = "approval";
+    box.innerHTML = `<b>Approval needed:</b> the agent wants to run <code>${esc(data.name)}</code><pre>${esc(JSON.stringify(data.input, null, 2))}</pre>
+      <div class="row"><button class="primary">Approve</button><button>Deny</button></div>`;
+    const [yes, no] = box.querySelectorAll("button");
+    const decide = async (ok) => {
+      yes.disabled = no.disabled = true;
+      await api("/api/approve", {method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({session_id: sessionId, call_id: data.id, approved: ok})});
+      box.querySelector(".row").innerHTML = ok ? "✓ Approved" : "✗ Denied";
+    };
+    yes.onclick = () => decide(true); no.onclick = () => decide(false);
+    trace.appendChild(box);
+  } else if (ev === "final") {
+    out.insertAdjacentHTML("beforeend", `<div class="answer">${esc(data.text)}</div>`);
+  } else if (ev === "error") {
+    out.insertAdjacentHTML("beforeend", `<div class="err">⚠ ${esc(data.message)}</div>`);
+  }
+  window.scrollTo(0, document.body.scrollHeight);
+}
+
+$("form").onsubmit = async (e) => {
+  e.preventDefault();
+  const q = $("q").value.trim();
+  if (!q || busy) return;
+  busy = true; $("send").disabled = true; $("q").value = "";
+  log.insertAdjacentHTML("beforeend", `<div class="msg userwrap"><div class="user">${esc(q)}</div></div>`);
+  const msg = document.createElement("div"); msg.className = "msg";
+  const trace = document.createElement("div"); trace.className = "trace";
+  const out = document.createElement("div");
+  msg.append(trace, out); log.appendChild(msg);
+
+  try {
+    const r = await api("/api/chat", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({session_id: sessionId, message: q})});
+    if (!r.ok) { out.innerHTML = `<div class="err">⚠ ${esc((await r.json()).detail || r.status)}</div>`; return; }
+    const reader = r.body.getReader(), dec = new TextDecoder(); let buf = "";
+    for (;;) {
+      const {done, value} = await reader.read(); if (done) break;
+      buf += dec.decode(value, {stream: true});
+      let i;
+      while ((i = buf.indexOf("\n\n")) >= 0) {
+        const block = buf.slice(0, i); buf = buf.slice(i + 2);
+        const ev = /^event: (.*)$/m.exec(block), d = /^data: (.*)$/m.exec(block);
+        if (ev && d && ev[1] !== "step") handle(ev[1], JSON.parse(d[1]), {trace, out});
+      }
+    }
+  } catch (err) {
+    out.innerHTML = `<div class="err">⚠ Connection error: ${esc(err.message)}</div>`;
+  } finally {
+    busy = false; $("send").disabled = false; $("q").focus();
+  }
+};
+
+(async () => {
+  const h = await (await fetch("/api/health")).json();
+  $("mode").textContent = h.mode === "live" ? "live" : "demo mode (no API key)";
+  if (h.mode !== "live") $("mode").classList.add("demo");
+  await newSession();
+})();
+</script>
+</body>
+</html>

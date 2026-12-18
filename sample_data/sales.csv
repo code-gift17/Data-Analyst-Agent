@@ -1,0 +1,601 @@
+order_id,order_date,region,category,product,units,unit_price,revenue,customer_segment
+1411,2025-01-01,West,Fashion,Sneakers,4,3514.96,14059.84,Consumer
+1156,2025-01-02,West,Electronics,Laptop,5,51067.46,255337.3,Consumer
+1274,2025-01-02,North,Fashion,Sneakers,1,3445.33,3445.33,Corporate
+1315,2025-01-03,West,Home,Mixer,6,4709.44,28256.64,Small Business
+1470,2025-01-03,West,Electronics,Headphones,6,3578.95,21473.7,Small Business
+1483,2025-01-03,East,Fashion,Backpack,6,1948.92,11693.52,Consumer
+1091,2025-01-06,West,Home,Air Fryer,1,6539.95,6539.95,Corporate
+1123,2025-01-06,East,Electronics,Smartwatch,4,8909.36,35637.44,Small Business
+1016,2025-01-07,South,Electronics,Headphones,3,3240.54,9721.62,Corporate
+1535,2025-01-07,West,Electronics,Laptop,5,56674.78,283373.9,Small Business
+1371,2025-01-08,North,Home,Mixer,4,4574.4,18297.6,Corporate
+1409,2025-01-09,East,Electronics,Laptop,3,51668.24,155004.72,Corporate
+1376,2025-01-10,North,Home,Mixer,4,4555.38,18221.52,Corporate
+1072,2025-01-11,East,Home,Mixer,4,4125.5,16502.0,Small Business
+1290,2025-01-12,North,Home,Lamp,3,1204.67,3614.01,Consumer
+1074,2025-01-13,South,Home,Lamp,1,1151.92,1151.92,Consumer
+1465,2025-01-13,East,Electronics,Laptop,4,51703.83,206815.32,Small Business
+1198,2025-01-14,East,Fashion,Sneakers,6,3029.65,18177.9,Consumer
+1472,2025-01-14,East,Fashion,Jacket,5,5001.74,25008.7,Consumer
+1035,2025-01-16,North,Fashion,Backpack,6,1743.84,10463.04,Small Business
+1085,2025-01-16,North,Fashion,Sneakers,1,3190.91,3190.91,Small Business
+1444,2025-01-16,East,Home,Mixer,1,4116.38,4116.38,Consumer
+1405,2025-01-17,East,Fashion,Sneakers,6,3164.82,18988.92,Small Business
+1187,2025-01-18,South,Electronics,Laptop,1,53965.88,53965.88,Consumer
+1208,2025-01-18,North,Home,Lamp,5,1131.98,5659.9,Small Business
+1517,2025-01-19,South,Fashion,Sneakers,3,2916.95,8750.85,Corporate
+1188,2025-01-20,South,Electronics,Laptop,5,56724.8,283624.0,Consumer
+1336,2025-01-20,North,Electronics,Laptop,5,59415.63,297078.15,Corporate
+1356,2025-01-20,North,Home,Air Fryer,6,5821.33,34927.98,Small Business
+1175,2025-01-21,West,Electronics,Smartwatch,3,9839.08,29517.24,Small Business
+1232,2025-01-21,West,Home,Lamp,3,1205.21,3615.63,Small Business
+1365,2025-01-22,West,Electronics,Smartwatch,1,8453.97,8453.97,Small Business
+1520,2025-01-23,North,Fashion,Jacket,4,4680.7,18722.8,Small Business
+1029,2025-01-25,North,Fashion,Backpack,5,1727.31,8636.55,Small Business
+1047,2025-01-25,South,Home,Lamp,1,1186.38,1186.38,Small Business
+1169,2025-01-25,South,Fashion,Sneakers,5,3452.72,17263.6,Consumer
+1415,2025-01-25,East,Fashion,Sneakers,4,3417.33,13669.32,Corporate
+1112,2025-01-26,North,Fashion,Sneakers,2,3028.85,6057.7,Small Business
+1261,2025-01-26,West,Fashion,Backpack,5,1947.54,9737.7,Small Business
+1311,2025-01-26,East,Electronics,Headphones,5,3350.48,16752.4,Corporate
+1333,2025-01-26,East,Home,Lamp,1,1088.25,1088.25,Small Business
+1531,2025-01-28,East,Electronics,Headphones,6,3251.87,19511.22,Consumer
+1585,2025-01-28,South,Fashion,Sneakers,2,2946.39,5892.78,Corporate
+1024,2025-02-01,North,Fashion,Sneakers,5,2976.81,14884.05,Corporate
+1553,2025-02-01,South,Fashion,Backpack,3,1689.97,5069.91,Small Business
+1230,2025-02-02,South,Home,Air Fryer,3,6052.03,18156.09,Small Business
+1479,2025-02-02,South,Fashion,Sneakers,5,3201.18,16005.9,Corporate
+1543,2025-02-02,East,Electronics,Laptop,4,51961.46,207845.84,Small Business
+1567,2025-02-02,South,Fashion,Jacket,2,4913.52,9827.04,Corporate
+1387,2025-02-03,East,Electronics,Smartwatch,5,9744.93,48724.65,Consumer
+1503,2025-02-03,North,Electronics,Smartwatch,5,9511.14,47555.7,Corporate
+1495,2025-02-04,West,Home,Mixer,4,4923.53,19694.12,Consumer
+1560,2025-02-04,West,Electronics,Headphones,2,3231.95,6463.9,Corporate
+1027,2025-02-05,East,Home,Air Fryer,1,6299.61,6299.61,Corporate
+1167,2025-02-05,North,Home,Mixer,3,4437.54,13312.62,Corporate
+1437,2025-02-05,North,Fashion,Jacket,3,5065.12,15195.36,Corporate
+1017,2025-02-06,East,Home,Air Fryer,4,5881.97,23527.88,Consumer
+1062,2025-02-06,South,Fashion,Sneakers,3,2912.24,8736.72,Corporate
+1102,2025-02-06,South,Fashion,Jacket,6,4475.19,26851.14,Small Business
+1150,2025-02-07,West,Fashion,Jacket,1,5083.47,5083.47,Consumer
+1270,2025-02-07,North,Fashion,Sneakers,1,2962.54,2962.54,Corporate
+1380,2025-02-07,South,Fashion,Sneakers,3,3228.71,9686.13,Small Business
+1034,2025-02-08,South,Electronics,Laptop,4,51663.77,206655.08,Corporate
+1126,2025-02-09,North,Electronics,Laptop,1,53366.14,53366.14,Small Business
+1114,2025-02-10,South,Electronics,Laptop,5,59878.95,299394.75,Corporate
+1193,2025-02-11,East,Fashion,Sneakers,6,3472.11,20832.66,Small Business
+1258,2025-02-11,East,Fashion,Jacket,2,4624.41,9248.82,Consumer
+1559,2025-02-11,West,Electronics,Smartwatch,1,9616.13,9616.13,Corporate
+1561,2025-02-11,North,Fashion,Backpack,4,1708.55,6834.2,Small Business
+1289,2025-02-12,North,Home,Air Fryer,6,5956.12,35736.72,Consumer
+1558,2025-02-12,South,Fashion,Jacket,6,4956.62,29739.72,Corporate
+1079,2025-02-13,North,Fashion,Jacket,4,4856.19,19424.76,Small Business
+1492,2025-02-14,West,Fashion,Jacket,3,4936.48,14809.44,Corporate
+1512,2025-02-14,West,Home,Air Fryer,2,6243.15,12486.3,Consumer
+1227,2025-02-15,North,Electronics,Smartwatch,4,8663.43,34653.72,Corporate
+1436,2025-02-15,South,Fashion,Backpack,6,1761.11,10566.66,Consumer
+1210,2025-02-16,South,Home,Air Fryer,6,6356.13,38136.78,Corporate
+1348,2025-02-16,South,Fashion,Backpack,4,1966.59,7866.36,Corporate
+1248,2025-02-18,South,Home,Lamp,1,1143.48,1143.48,Consumer
+1426,2025-02-18,West,Electronics,Headphones,3,3511.75,10535.25,Small Business
+1006,2025-02-19,East,Fashion,Sneakers,5,3288.9,16444.5,Consumer
+1007,2025-02-19,West,Fashion,Backpack,1,1842.84,1842.84,Small Business
+1060,2025-02-20,North,Electronics,Headphones,2,3196.64,6393.28,Corporate
+1131,2025-02-20,East,Electronics,Smartwatch,3,8753.35,26260.05,Small Business
+1068,2025-02-21,West,Electronics,Laptop,6,59178.4,355070.4,Consumer
+1213,2025-02-21,West,Fashion,Backpack,3,1748.02,5244.06,Corporate
+1223,2025-02-21,West,Home,Mixer,1,4302.72,4302.72,Corporate
+1244,2025-02-21,North,Electronics,Laptop,3,52250.29,156750.87,Small Business
+1050,2025-02-22,South,Home,Air Fryer,2,5914.01,11828.02,Small Business
+1081,2025-02-22,West,Fashion,Backpack,5,1643.78,8218.9,Corporate
+1242,2025-02-22,East,Fashion,Backpack,3,1674.99,5024.97,Corporate
+1440,2025-02-24,East,Electronics,Smartwatch,3,8402.41,25207.23,Small Business
+1012,2025-02-25,East,Electronics,Smartwatch,5,9131.45,45657.25,Corporate
+1141,2025-02-25,East,Fashion,Backpack,3,1725.76,5177.28,Corporate
+1037,2025-02-26,West,Fashion,Jacket,6,4700.0,28200.0,Small Business
+1259,2025-02-26,West,Fashion,Backpack,1,1763.6,1763.6,Small Business
+1467,2025-02-26,South,Electronics,Laptop,5,53252.76,266263.8,Consumer
+1556,2025-02-26,West,Fashion,Backpack,2,1834.41,3668.82,Consumer
+1088,2025-02-27,West,Home,Air Fryer,5,6561.73,32808.65,Corporate
+1155,2025-02-27,East,Electronics,Headphones,1,3434.35,3434.35,Corporate
+1360,2025-02-27,North,Home,Air Fryer,3,6015.11,18045.33,Small Business
+1025,2025-02-28,South,Fashion,Sneakers,2,3273.0,6546.0,Small Business
+1294,2025-02-28,North,Home,Air Fryer,5,6167.81,30839.05,Small Business
+1455,2025-02-28,North,Electronics,Smartwatch,2,9493.74,18987.48,Corporate
+1135,2025-03-01,South,Electronics,Headphones,6,3362.32,20173.92,Small Business
+1515,2025-03-01,West,Electronics,Smartwatch,6,8334.94,50009.64,Small Business
+1042,2025-03-02,West,Fashion,Jacket,6,4659.63,27957.78,Small Business
+1158,2025-03-03,South,Electronics,Smartwatch,1,8790.72,8790.72,Corporate
+1555,2025-03-04,West,Fashion,Jacket,3,5096.65,15289.95,Consumer
+1019,2025-03-05,North,Electronics,Laptop,2,56743.68,113487.36,Corporate
+1421,2025-03-05,West,Fashion,Sneakers,4,3287.52,13150.08,Consumer
+1038,2025-03-06,West,Electronics,Smartwatch,2,8149.59,16299.18,Small Business
+1322,2025-03-06,North,Electronics,Smartwatch,1,8661.44,8661.44,Consumer
+1313,2025-03-07,North,Electronics,Smartwatch,5,8242.68,41213.4,Small Business
+1358,2025-03-07,West,Fashion,Backpack,4,1795.22,7180.88,Small Business
+1432,2025-03-07,South,Electronics,Laptop,5,57748.31,288741.55,Corporate
+1473,2025-03-07,North,Electronics,Laptop,2,55324.3,110648.6,Corporate
+1137,2025-03-08,North,Electronics,Headphones,4,3195.31,12781.24,Corporate
+1282,2025-03-09,West,Electronics,Smartwatch,5,9332.35,46661.75,Corporate
+1076,2025-03-10,South,Fashion,Jacket,6,4913.96,29483.76,Consumer
+1180,2025-03-10,West,Electronics,Laptop,5,56381.8,281909.0,Small Business
+1392,2025-03-10,South,Fashion,Sneakers,1,3053.37,3053.37,Small Business
+1420,2025-03-10,North,Home,Lamp,5,1219.47,6097.35,Consumer
+1429,2025-03-10,North,Fashion,Backpack,3,1810.95,5432.85,Consumer
+1462,2025-03-10,West,Electronics,Smartwatch,5,8736.28,43681.4,Corporate
+1546,2025-03-10,South,Fashion,Backpack,3,1736.78,5210.34,Consumer
+1124,2025-03-11,West,Electronics,Laptop,2,51540.63,103081.26,Consumer
+1304,2025-03-11,South,Fashion,Jacket,2,5026.62,10053.24,Small Business
+1554,2025-03-11,South,Home,Mixer,3,4454.66,13363.98,Corporate
+1162,2025-03-13,South,Home,Lamp,3,1109.53,3328.59,Small Business
+1059,2025-03-14,North,Electronics,Smartwatch,1,8584.06,8584.06,Small Business
+1092,2025-03-14,North,Home,Lamp,3,1170.27,3510.81,Corporate
+1352,2025-03-14,South,Fashion,Jacket,5,4681.92,23409.6,Consumer
+1305,2025-03-15,West,Home,Lamp,2,1143.94,2287.88,Consumer
+1337,2025-03-15,East,Fashion,Backpack,1,1804.19,1804.19,Corporate
+1100,2025-03-16,East,Fashion,Sneakers,4,3099.94,12399.76,Corporate
+1181,2025-03-16,North,Home,Mixer,2,4601.27,9202.54,Consumer
+1268,2025-03-16,North,Fashion,Backpack,4,1817.57,7270.28,Small Business
+1111,2025-03-17,West,Electronics,Laptop,6,50697.79,304186.74,Consumer
+1367,2025-03-17,North,Electronics,Laptop,5,50673.11,253365.55,Consumer
+1491,2025-03-17,South,Electronics,Headphones,6,3396.17,20377.02,Corporate
+1343,2025-03-18,East,Electronics,Laptop,1,56165.17,56165.17,Corporate
+1532,2025-03-18,North,Fashion,Sneakers,3,3212.81,9638.43,Corporate
+1460,2025-03-19,East,Fashion,Jacket,1,4458.06,4458.06,Corporate
+1178,2025-03-20,East,Home,Mixer,6,4912.18,29473.08,Small Business
+1246,2025-03-20,North,Home,Lamp,6,1226.01,7356.06,Small Business
+1279,2025-03-20,South,Fashion,Sneakers,3,3254.19,9762.57,Corporate
+1522,2025-03-20,East,Home,Lamp,2,1314.65,2629.3,Consumer
+1113,2025-03-21,West,Fashion,Jacket,3,4827.12,14481.36,Small Business
+1269,2025-03-21,North,Home,Mixer,1,4434.3,4434.3,Small Business
+1478,2025-03-21,North,Fashion,Jacket,2,4704.81,9409.62,Consumer
+1075,2025-03-22,West,Fashion,Backpack,6,1902.25,11413.5,Corporate
+1456,2025-03-22,East,Home,Mixer,1,4323.6,4323.6,Small Business
+1021,2025-03-23,North,Fashion,Jacket,5,5232.21,26161.05,Corporate
+1051,2025-03-23,South,Home,Mixer,6,4644.23,27865.38,Corporate
+1053,2025-03-23,West,Fashion,Sneakers,4,3516.21,14064.84,Corporate
+1318,2025-03-23,North,Home,Mixer,3,4567.43,13702.29,Corporate
+1581,2025-03-23,South,Electronics,Headphones,4,3435.21,13740.84,Consumer
+1453,2025-03-24,West,Electronics,Smartwatch,6,8358.57,50151.42,Corporate
+1011,2025-03-25,West,Fashion,Jacket,3,4465.91,13397.73,Corporate
+1237,2025-03-25,South,Electronics,Laptop,1,58405.3,58405.3,Corporate
+1245,2025-03-25,South,Electronics,Laptop,4,53310.88,213243.52,Consumer
+1542,2025-03-25,North,Fashion,Sneakers,6,3012.42,18074.52,Corporate
+1595,2025-03-27,North,Home,Air Fryer,5,5994.91,29974.55,Small Business
+1217,2025-03-28,East,Home,Lamp,4,1238.9,4955.6,Consumer
+1459,2025-04-01,West,Electronics,Laptop,6,54484.4,326906.4,Corporate
+1335,2025-04-02,East,Electronics,Headphones,3,3229.13,9687.39,Small Business
+1023,2025-04-03,North,Home,Mixer,2,4446.56,8893.12,Corporate
+1089,2025-04-03,East,Home,Mixer,5,4131.27,20656.35,Corporate
+1056,2025-04-04,North,Electronics,Laptop,1,52421.21,52421.21,Consumer
+1139,2025-04-04,West,Fashion,Sneakers,4,3199.02,12796.08,Consumer
+1203,2025-04-04,North,Electronics,Laptop,1,49878.7,49878.7,Small Business
+1357,2025-04-04,West,Electronics,Smartwatch,4,8773.95,35095.8,Small Business
+1408,2025-04-04,East,Home,Air Fryer,6,5747.21,34483.26,Corporate
+1569,2025-04-05,South,Electronics,Laptop,6,55125.39,330752.34,Consumer
+1381,2025-04-06,West,Home,Air Fryer,3,5823.5,17470.5,Corporate
+1046,2025-04-07,North,Fashion,Sneakers,3,2907.01,8721.03,Small Business
+1287,2025-04-07,East,Fashion,Sneakers,2,2939.0,5878.0,Corporate
+1493,2025-04-07,North,Electronics,Smartwatch,6,9341.02,56046.12,Consumer
+1570,2025-04-07,North,Home,Mixer,2,4667.43,9334.86,Consumer
+1575,2025-04-07,South,Home,Mixer,5,4462.11,22310.55,Corporate
+1104,2025-04-08,North,Electronics,Smartwatch,1,8414.45,8414.45,Corporate
+1309,2025-04-08,West,Home,Air Fryer,1,5868.17,5868.17,Consumer
+1372,2025-04-08,South,Electronics,Smartwatch,2,8179.16,16358.32,Corporate
+1466,2025-04-08,South,Fashion,Sneakers,6,2916.35,17498.1,Small Business
+1221,2025-04-09,South,Electronics,Headphones,6,3846.45,23078.7,Small Business
+1312,2025-04-09,South,Electronics,Headphones,5,3276.48,16382.4,Small Business
+1382,2025-04-10,South,Fashion,Backpack,4,1801.74,7206.96,Corporate
+1562,2025-04-10,South,Home,Air Fryer,4,6066.35,24265.4,Consumer
+1378,2025-04-13,East,Home,Lamp,2,1192.08,2384.16,Consumer
+1527,2025-04-13,East,Electronics,Smartwatch,5,8173.06,40865.3,Small Business
+1103,2025-04-15,West,Home,Lamp,3,1319.15,3957.45,Corporate
+1271,2025-04-15,North,Fashion,Backpack,6,1887.91,11327.46,Corporate
+1080,2025-04-16,North,Fashion,Backpack,3,1621.19,4863.57,Small Business
+1551,2025-04-16,North,Home,Mixer,3,4827.59,14482.77,Consumer
+1073,2025-04-17,North,Fashion,Sneakers,1,2938.15,2938.15,Consumer
+1433,2025-04-17,West,Fashion,Sneakers,6,3040.99,18245.94,Consumer
+1510,2025-04-17,South,Home,Lamp,2,1275.2,2550.4,Small Business
+1596,2025-04-17,South,Home,Mixer,1,4195.93,4195.93,Small Business
+1434,2025-04-18,North,Fashion,Jacket,5,4988.85,24944.25,Corporate
+1494,2025-04-19,North,Fashion,Backpack,4,1871.43,7485.72,Consumer
+1598,2025-04-20,West,Home,Air Fryer,3,6513.66,19540.98,Consumer
+1241,2025-04-21,West,Home,Air Fryer,3,5784.38,17353.14,Corporate
+1564,2025-04-23,South,Fashion,Backpack,6,1702.53,10215.18,Consumer
+1052,2025-04-24,West,Electronics,Headphones,1,3428.78,3428.78,Consumer
+1082,2025-04-24,West,Electronics,Headphones,2,3311.52,6623.04,Corporate
+1097,2025-04-25,West,Fashion,Jacket,3,5073.74,15221.22,Consumer
+1031,2025-04-26,South,Electronics,Smartwatch,2,9573.0,19146.0,Consumer
+1161,2025-04-27,South,Home,Lamp,4,1123.91,4495.64,Consumer
+1506,2025-04-27,West,Fashion,Jacket,6,5079.72,30478.32,Corporate
+1449,2025-04-28,East,Home,Air Fryer,5,6020.4,30102.0,Corporate
+1489,2025-04-28,West,Fashion,Sneakers,6,3110.63,18663.78,Consumer
+1497,2025-04-28,East,Electronics,Headphones,2,3661.98,7323.96,Small Business
+1185,2025-05-01,East,Home,Air Fryer,1,6173.94,6173.94,Small Business
+1425,2025-05-01,East,Electronics,Headphones,4,3712.91,14851.64,Small Business
+1578,2025-05-01,North,Fashion,Jacket,3,4789.49,14368.47,Consumer
+1064,2025-05-02,South,Home,Mixer,1,4066.59,4066.59,Small Business
+1117,2025-05-02,West,Fashion,Backpack,1,1689.88,1689.88,Consumer
+1190,2025-05-03,West,Electronics,Smartwatch,3,9226.73,27680.19,Small Business
+1388,2025-05-03,West,Electronics,Smartwatch,2,8619.42,17238.84,Corporate
+1441,2025-05-04,East,Fashion,Sneakers,2,3118.73,6237.46,Small Business
+1310,2025-05-05,East,Electronics,Smartwatch,6,8128.85,48773.1,Small Business
+1450,2025-05-05,South,Fashion,Sneakers,5,3279.76,16398.8,Consumer
+1477,2025-05-05,West,Fashion,Backpack,3,1623.25,4869.75,Consumer
+1265,2025-05-06,North,Fashion,Jacket,4,4352.87,17411.48,Corporate
+1314,2025-05-06,South,Fashion,Jacket,2,4451.56,8903.12,Small Business
+1041,2025-05-07,East,Electronics,Laptop,3,55012.78,165038.34,Corporate
+1142,2025-05-07,South,Home,Lamp,4,1139.38,4557.52,Consumer
+1247,2025-05-07,North,Fashion,Backpack,4,1869.41,7477.64,Small Business
+1338,2025-05-08,East,Fashion,Jacket,6,4404.33,26425.98,Corporate
+1403,2025-05-08,East,Electronics,Smartwatch,1,8402.49,8402.49,Corporate
+1538,2025-05-08,South,Home,Mixer,4,4312.38,17249.52,Small Business
+1094,2025-05-09,West,Electronics,Smartwatch,3,8216.96,24650.88,Small Business
+1281,2025-05-09,North,Electronics,Headphones,4,3260.1,13040.4,Corporate
+1498,2025-05-09,South,Electronics,Laptop,1,60129.58,60129.58,Small Business
+1020,2025-05-10,East,Fashion,Sneakers,1,2973.23,2973.23,Small Business
+1518,2025-05-11,West,Fashion,Backpack,3,1707.06,5121.18,Consumer
+1443,2025-05-12,North,Fashion,Sneakers,2,3324.11,6648.22,Small Business
+1454,2025-05-12,South,Electronics,Smartwatch,5,9132.35,45661.75,Small Business
+1234,2025-05-13,North,Electronics,Headphones,4,3193.05,12772.2,Corporate
+1005,2025-05-14,East,Fashion,Sneakers,2,3226.04,6452.08,Small Business
+1240,2025-05-14,North,Home,Lamp,6,1124.61,6747.66,Small Business
+1373,2025-05-14,West,Electronics,Headphones,5,3326.38,16631.9,Consumer
+1399,2025-05-17,West,Fashion,Sneakers,1,3103.38,3103.38,Corporate
+1500,2025-05-18,East,Home,Lamp,3,1245.67,3737.01,Corporate
+1107,2025-05-19,South,Electronics,Headphones,3,3238.11,9714.33,Consumer
+1306,2025-05-19,South,Electronics,Laptop,3,53179.6,159538.8,Corporate
+1354,2025-05-19,East,Electronics,Laptop,4,52798.01,211192.04,Small Business
+1225,2025-05-20,South,Electronics,Laptop,6,53951.85,323711.1,Corporate
+1096,2025-05-21,East,Electronics,Smartwatch,2,8548.78,17097.56,Corporate
+1593,2025-05-21,North,Fashion,Backpack,2,1724.82,3449.64,Corporate
+1379,2025-05-22,South,Home,Mixer,1,4357.28,4357.28,Consumer
+1490,2025-05-22,South,Home,Mixer,1,4774.52,4774.52,Consumer
+1588,2025-05-22,West,Home,Air Fryer,6,6158.31,36949.86,Small Business
+1018,2025-05-23,West,Home,Lamp,4,1316.75,5267.0,Consumer
+1485,2025-05-23,East,Home,Mixer,4,4267.65,17070.6,Consumer
+1586,2025-05-24,West,Fashion,Backpack,3,1863.45,5590.35,Consumer
+1120,2025-05-25,South,Home,Mixer,2,4257.73,8515.46,Corporate
+1487,2025-05-25,East,Electronics,Headphones,2,3725.98,7451.96,Consumer
+1545,2025-05-25,East,Electronics,Headphones,2,3762.3,7524.6,Small Business
+1552,2025-05-25,East,Electronics,Headphones,2,3555.15,7110.3,Consumer
+1105,2025-05-26,North,Electronics,Headphones,5,3291.5,16457.5,Small Business
+1172,2025-05-27,West,Home,Lamp,4,1114.46,4457.84,Consumer
+1362,2025-05-27,South,Electronics,Smartwatch,5,8474.03,42370.15,Corporate
+1445,2025-05-28,South,Electronics,Smartwatch,6,9305.22,55831.32,Small Business
+1396,2025-06-01,East,Fashion,Backpack,1,1920.34,1920.34,Consumer
+1438,2025-06-02,South,Electronics,Laptop,1,57221.24,57221.24,Corporate
+1424,2025-06-03,South,Fashion,Jacket,4,4328.45,17313.8,Small Business
+1231,2025-06-04,South,Electronics,Smartwatch,5,8922.21,44611.05,Small Business
+1148,2025-06-05,East,Electronics,Headphones,1,3292.78,3292.78,Consumer
+1030,2025-06-06,East,Home,Lamp,3,1265.27,3795.81,Small Business
+1138,2025-06-06,North,Fashion,Backpack,4,1938.05,7752.2,Corporate
+1583,2025-06-06,West,Home,Mixer,2,4366.39,8732.78,Corporate
+1296,2025-06-08,North,Home,Mixer,6,4249.55,25497.3,Corporate
+1475,2025-06-08,West,Fashion,Backpack,6,1842.72,11056.32,Consumer
+1084,2025-06-09,East,Fashion,Sneakers,6,3355.66,20133.96,Small Business
+1278,2025-06-10,East,Home,Lamp,3,1094.55,3283.65,Small Business
+1054,2025-06-11,North,Home,Mixer,1,4699.94,4699.94,Corporate
+1316,2025-06-11,West,Electronics,Smartwatch,3,9615.43,28846.29,Consumer
+1288,2025-06-13,South,Fashion,Backpack,5,1928.5,9642.5,Consumer
+1350,2025-06-13,West,Home,Air Fryer,5,6066.42,30332.1,Small Business
+1377,2025-06-13,North,Fashion,Jacket,6,4382.83,26296.98,Corporate
+1580,2025-06-13,East,Electronics,Laptop,4,56312.04,225248.16,Corporate
+1599,2025-06-13,West,Fashion,Jacket,3,4690.1,14070.3,Corporate
+1008,2025-06-15,East,Fashion,Jacket,5,5206.5,26032.5,Corporate
+1136,2025-06-15,North,Electronics,Headphones,3,3698.68,11096.04,Small Business
+1307,2025-06-15,North,Home,Mixer,4,4152.75,16611.0,Small Business
+1410,2025-06-15,East,Electronics,Laptop,4,55761.04,223044.16,Consumer
+1530,2025-06-16,West,Electronics,Smartwatch,1,9090.68,9090.68,Small Business
+1330,2025-06-17,East,Fashion,Sneakers,2,3493.03,6986.06,Consumer
+1431,2025-06-17,West,Fashion,Jacket,2,4862.22,9724.44,Corporate
+1474,2025-06-18,South,Home,Air Fryer,6,6106.19,36637.14,Small Business
+1276,2025-06-19,South,Electronics,Headphones,6,3457.11,20742.66,Consumer
+1295,2025-06-19,West,Electronics,Headphones,2,3598.44,7196.88,Consumer
+1390,2025-06-22,West,Electronics,Laptop,6,57100.49,342602.94,Consumer
+1504,2025-06-22,East,Fashion,Backpack,6,1779.27,10675.62,Corporate
+1032,2025-06-24,East,Fashion,Jacket,1,5270.02,5270.02,Corporate
+1157,2025-06-24,East,Fashion,Backpack,5,1681.81,8409.05,Corporate
+1412,2025-06-24,West,Fashion,Backpack,5,1715.2,8576.0,Corporate
+1127,2025-06-25,West,Electronics,Headphones,3,3725.41,11176.23,Consumer
+1206,2025-06-25,East,Fashion,Jacket,5,4803.59,24017.95,Small Business
+1298,2025-06-25,East,Electronics,Laptop,1,59833.19,59833.19,Small Business
+1572,2025-06-26,East,Fashion,Sneakers,4,2939.13,11756.52,Small Business
+1093,2025-06-27,South,Electronics,Headphones,4,3234.03,12936.12,Small Business
+1361,2025-06-27,West,Home,Lamp,5,1293.15,6465.75,Small Business
+1523,2025-06-28,West,Fashion,Sneakers,1,2931.16,2931.16,Corporate
+1207,2025-07-01,North,Fashion,Sneakers,4,3211.92,12847.68,Corporate
+1209,2025-07-01,North,Home,Mixer,5,4231.83,21159.15,Consumer
+1385,2025-07-01,South,Home,Lamp,6,1252.37,7514.22,Corporate
+1130,2025-07-02,North,Home,Mixer,4,4106.32,16425.28,Corporate
+1393,2025-07-02,South,Fashion,Sneakers,5,2983.69,14918.45,Corporate
+1547,2025-07-02,East,Fashion,Sneakers,3,3123.18,9369.54,Consumer
+1293,2025-07-03,East,Electronics,Laptop,1,50060.97,50060.97,Small Business
+1587,2025-07-03,West,Home,Lamp,5,1229.76,6148.8,Corporate
+1549,2025-07-04,North,Home,Lamp,1,1278.84,1278.84,Small Business
+1222,2025-07-05,East,Electronics,Laptop,2,58243.77,116487.54,Corporate
+1326,2025-07-05,South,Electronics,Laptop,5,56009.93,280049.65,Consumer
+1423,2025-07-05,North,Fashion,Backpack,3,1645.92,4937.76,Small Business
+1544,2025-07-05,South,Home,Lamp,1,1301.73,1301.73,Consumer
+1300,2025-07-06,South,Home,Air Fryer,4,5686.15,22744.6,Small Business
+1417,2025-07-06,East,Fashion,Jacket,6,5112.31,30673.86,Consumer
+1329,2025-07-08,East,Home,Air Fryer,3,6258.63,18775.89,Corporate
+1205,2025-07-09,East,Home,Air Fryer,1,5821.08,5821.08,Consumer
+1256,2025-07-09,East,Home,Air Fryer,5,5463.26,27316.3,Corporate
+1260,2025-07-10,South,Fashion,Sneakers,1,2883.97,2883.97,Corporate
+1257,2025-07-11,East,Home,Air Fryer,5,6581.14,32905.7,Consumer
+1177,2025-07-12,East,Home,Air Fryer,5,5575.43,27877.15,Consumer
+1022,2025-07-13,West,Fashion,Backpack,4,1761.88,7047.52,Small Business
+1108,2025-07-13,East,Home,Mixer,6,4451.27,26707.62,Consumer
+1165,2025-07-13,West,Fashion,Sneakers,6,3115.17,18691.02,Consumer
+1565,2025-07-13,East,Home,Mixer,5,4516.3,22581.5,Small Business
+1577,2025-07-13,East,Fashion,Jacket,1,4539.21,4539.21,Small Business
+1484,2025-07-14,South,Electronics,Smartwatch,4,9800.91,39203.64,Consumer
+1140,2025-07-15,South,Electronics,Laptop,5,59303.89,296519.45,Small Business
+1267,2025-07-15,West,Fashion,Backpack,1,1625.09,1625.09,Small Business
+1482,2025-07-15,North,Fashion,Jacket,2,4630.88,9261.76,Consumer
+1590,2025-07-15,South,Electronics,Smartwatch,3,9451.93,28355.79,Small Business
+1524,2025-07-16,North,Home,Lamp,6,1261.69,7570.14,Consumer
+1066,2025-07-17,South,Home,Lamp,3,1245.06,3735.18,Corporate
+1236,2025-07-17,West,Home,Lamp,2,1318.62,2637.24,Corporate
+1507,2025-07-17,East,Fashion,Sneakers,3,3272.2,9816.6,Consumer
+1280,2025-07-20,East,Home,Lamp,2,1273.8,2547.6,Small Business
+1328,2025-07-20,West,Home,Lamp,5,1206.15,6030.75,Consumer
+1427,2025-07-20,North,Fashion,Sneakers,5,2932.12,14660.6,Small Business
+1579,2025-07-20,East,Home,Air Fryer,3,5948.98,17846.94,Small Business
+1001,2025-07-21,North,Home,Mixer,1,4115.19,4115.19,Corporate
+1214,2025-07-21,East,Fashion,Sneakers,1,3118.05,3118.05,Corporate
+1521,2025-07-21,East,Home,Air Fryer,5,6372.99,31864.95,Consumer
+1151,2025-07-22,North,Home,Mixer,5,4189.1,20945.5,Small Business
+1374,2025-07-22,West,Electronics,Smartwatch,6,9152.68,54916.08,Corporate
+1109,2025-07-23,West,Electronics,Laptop,4,60151.09,240604.36,Consumer
+1106,2025-07-24,East,Home,Air Fryer,5,5652.01,28260.05,Corporate
+1154,2025-07-24,North,Fashion,Sneakers,4,3010.35,12041.4,Corporate
+1539,2025-07-24,South,Fashion,Jacket,4,4515.71,18062.84,Consumer
+1095,2025-07-25,East,Electronics,Headphones,3,3747.98,11243.94,Consumer
+1407,2025-07-25,South,Electronics,Smartwatch,2,9318.65,18637.3,Small Business
+1534,2025-07-26,East,Home,Mixer,4,4820.98,19283.92,Corporate
+1043,2025-07-27,South,Fashion,Backpack,5,1667.07,8335.35,Small Business
+1057,2025-07-28,East,Home,Mixer,6,4787.08,28722.48,Corporate
+1191,2025-07-28,West,Fashion,Sneakers,4,3356.92,13427.68,Consumer
+1224,2025-07-28,East,Electronics,Laptop,4,57127.83,228511.32,Corporate
+1375,2025-08-01,South,Home,Lamp,2,1100.99,2201.98,Corporate
+1591,2025-08-02,North,Fashion,Backpack,3,1793.69,5381.07,Corporate
+1529,2025-08-03,North,Electronics,Laptop,2,55708.55,111417.1,Small Business
+1065,2025-08-04,West,Home,Mixer,6,4787.03,28722.18,Small Business
+1204,2025-08-04,South,Fashion,Jacket,2,4413.95,8827.9,Corporate
+1324,2025-08-04,South,Electronics,Smartwatch,3,9665.15,28995.45,Consumer
+1528,2025-08-04,North,Home,Air Fryer,1,5664.85,5664.85,Small Business
+1317,2025-08-05,South,Electronics,Headphones,6,3336.38,20018.28,Small Business
+1435,2025-08-05,North,Fashion,Sneakers,5,3232.36,16161.8,Small Business
+1070,2025-08-06,North,Home,Mixer,2,4292.13,8584.26,Corporate
+1192,2025-08-06,East,Fashion,Backpack,2,1978.78,3957.56,Consumer
+1212,2025-08-06,North,Fashion,Sneakers,1,3480.78,3480.78,Corporate
+1250,2025-08-06,North,Home,Mixer,5,4589.64,22948.2,Consumer
+1128,2025-08-07,West,Electronics,Smartwatch,3,9074.75,27224.25,Consumer
+1422,2025-08-07,North,Electronics,Headphones,2,3656.07,7312.14,Consumer
+1086,2025-08-10,West,Electronics,Smartwatch,6,9029.76,54178.56,Corporate
+1159,2025-08-11,West,Electronics,Laptop,1,56184.09,56184.09,Consumer
+1303,2025-08-11,West,Fashion,Sneakers,3,3406.76,10220.28,Consumer
+1451,2025-08-11,East,Home,Lamp,5,1192.42,5962.1,Corporate
+1145,2025-08-12,South,Home,Mixer,1,4839.19,4839.19,Consumer
+1526,2025-08-13,North,Electronics,Laptop,4,50988.09,203952.36,Small Business
+1525,2025-08-15,West,Fashion,Backpack,6,1922.25,11533.5,Corporate
+1325,2025-08-16,East,Home,Mixer,5,4500.68,22503.4,Consumer
+1340,2025-08-16,East,Home,Lamp,3,1087.43,3262.29,Consumer
+1116,2025-08-17,North,Fashion,Sneakers,2,3230.08,6460.16,Corporate
+1447,2025-08-17,North,Home,Mixer,4,4835.75,19343.0,Consumer
+1571,2025-08-17,North,Home,Mixer,3,4867.29,14601.87,Consumer
+1164,2025-08-18,West,Home,Lamp,6,1266.74,7600.44,Corporate
+1285,2025-08-18,East,Electronics,Headphones,1,3525.31,3525.31,Consumer
+1568,2025-08-19,West,Home,Mixer,2,4059.69,8119.38,Corporate
+1186,2025-08-20,South,Fashion,Backpack,5,1884.07,9420.35,Consumer
+1263,2025-08-21,South,Fashion,Backpack,2,1656.49,3312.98,Consumer
+1083,2025-08-22,South,Home,Mixer,3,4740.27,14220.81,Consumer
+1055,2025-08-23,East,Fashion,Jacket,1,4688.97,4688.97,Small Business
+1395,2025-08-23,West,Electronics,Smartwatch,5,8558.48,42792.4,Small Business
+1514,2025-08-23,West,Home,Air Fryer,1,5939.18,5939.18,Small Business
+1327,2025-08-24,North,Fashion,Backpack,4,1679.16,6716.64,Small Business
+1505,2025-08-24,East,Fashion,Sneakers,6,3426.22,20557.32,Small Business
+1044,2025-08-25,South,Fashion,Sneakers,2,3269.47,6538.94,Consumer
+1255,2025-08-25,South,Home,Air Fryer,5,6064.95,30324.75,Corporate
+1389,2025-08-25,South,Home,Air Fryer,6,6459.31,38755.86,Corporate
+1368,2025-08-27,North,Electronics,Smartwatch,4,9203.41,36813.64,Small Business
+1471,2025-08-28,East,Home,Air Fryer,1,5430.89,5430.89,Small Business
+1488,2025-08-28,West,Home,Mixer,2,4195.44,8390.88,Consumer
+1519,2025-08-28,West,Fashion,Backpack,1,1692.61,1692.61,Corporate
+1028,2025-09-01,East,Fashion,Sneakers,2,3488.63,6977.26,Consumer
+1195,2025-09-01,South,Electronics,Laptop,2,52364.06,104728.12,Small Business
+1297,2025-09-01,West,Home,Mixer,1,4282.11,4282.11,Consumer
+1464,2025-09-01,South,Home,Air Fryer,2,6151.74,12303.48,Small Business
+1249,2025-09-02,South,Home,Air Fryer,4,5960.51,23842.04,Small Business
+1319,2025-09-03,South,Fashion,Jacket,1,4662.45,4662.45,Corporate
+1215,2025-09-06,South,Home,Lamp,4,1315.78,5263.12,Corporate
+1002,2025-09-07,West,Fashion,Sneakers,1,2935.01,2935.01,Consumer
+1049,2025-09-07,North,Fashion,Jacket,4,4451.65,17806.6,Corporate
+1087,2025-09-07,West,Home,Mixer,3,4930.31,14790.93,Consumer
+1563,2025-09-08,North,Fashion,Backpack,1,1625.44,1625.44,Corporate
+1211,2025-09-09,East,Fashion,Jacket,5,5226.12,26130.6,Consumer
+1071,2025-09-11,East,Home,Air Fryer,2,5441.34,10882.68,Consumer
+1342,2025-09-11,South,Electronics,Headphones,4,3338.95,13355.8,Corporate
+1413,2025-09-11,North,Home,Mixer,1,4373.37,4373.37,Small Business
+1418,2025-09-12,North,Home,Mixer,3,4265.44,12796.32,Consumer
+1499,2025-09-12,North,Electronics,Headphones,3,3157.41,9472.23,Small Business
+1341,2025-09-13,East,Electronics,Smartwatch,5,8813.62,44068.1,Consumer
+1344,2025-09-13,North,Fashion,Sneakers,4,3106.63,12426.52,Small Business
+1003,2025-09-14,North,Electronics,Laptop,1,58595.37,58595.37,Consumer
+1061,2025-09-14,North,Electronics,Headphones,3,3585.19,10755.57,Small Business
+1501,2025-09-14,West,Home,Air Fryer,4,6567.52,26270.08,Corporate
+1308,2025-09-16,South,Fashion,Sneakers,3,2956.28,8868.84,Corporate
+1550,2025-09-17,East,Electronics,Smartwatch,1,8623.37,8623.37,Consumer
+1048,2025-09-18,South,Home,Air Fryer,4,6009.3,24037.2,Small Business
+1098,2025-09-18,North,Fashion,Jacket,2,5010.79,10021.58,Small Business
+1283,2025-09-18,South,Fashion,Sneakers,4,3390.33,13561.32,Small Business
+1058,2025-09-19,North,Electronics,Smartwatch,4,9360.75,37443.0,Corporate
+1557,2025-09-19,South,Electronics,Laptop,1,54043.1,54043.1,Corporate
+1189,2025-09-20,West,Home,Mixer,6,4506.25,27037.5,Small Business
+1468,2025-09-21,North,Electronics,Headphones,1,3597.92,3597.92,Consumer
+1202,2025-09-22,West,Home,Mixer,1,4841.74,4841.74,Consumer
+1332,2025-09-22,West,Home,Mixer,1,4252.93,4252.93,Corporate
+1461,2025-09-22,South,Fashion,Backpack,3,1646.46,4939.38,Small Business
+1400,2025-09-24,West,Home,Lamp,6,1279.2,7675.2,Small Business
+1541,2025-09-24,East,Electronics,Smartwatch,2,8996.79,17993.58,Consumer
+1063,2025-09-25,South,Fashion,Jacket,2,4598.36,9196.72,Corporate
+1321,2025-09-26,South,Fashion,Sneakers,5,2966.0,14830.0,Consumer
+1584,2025-09-26,South,Home,Air Fryer,5,5627.34,28136.7,Corporate
+1163,2025-09-27,East,Electronics,Laptop,6,49919.42,299516.52,Consumer
+1355,2025-09-27,West,Fashion,Jacket,5,5018.03,25090.15,Corporate
+1110,2025-09-28,South,Electronics,Headphones,4,3830.57,15322.28,Consumer
+1416,2025-09-28,East,Electronics,Smartwatch,6,8403.23,50419.38,Small Business
+1115,2025-10-01,West,Home,Mixer,3,4533.73,13601.19,Corporate
+1004,2025-10-02,North,Fashion,Backpack,6,1830.79,10984.74,Consumer
+1266,2025-10-02,North,Fashion,Backpack,4,1824.3,7297.2,Corporate
+1284,2025-10-02,South,Electronics,Headphones,8,3426.85,27414.8,Small Business
+1199,2025-10-03,South,Home,Lamp,5,1298.59,6492.95,Consumer
+1349,2025-10-04,West,Home,Lamp,6,1284.4,7706.4,Small Business
+1122,2025-10-05,North,Fashion,Sneakers,5,2914.79,14573.95,Corporate
+1183,2025-10-05,West,Fashion,Jacket,3,4671.59,14014.77,Consumer
+1536,2025-10-05,East,Home,Lamp,4,1303.31,5213.24,Corporate
+1200,2025-10-06,North,Electronics,Laptop,3,60251.49,180754.47,Consumer
+1143,2025-10-07,East,Electronics,Headphones,4,3195.36,12781.44,Small Business
+1339,2025-10-08,East,Fashion,Backpack,9,1759.19,15832.71,Small Business
+1147,2025-10-09,North,Electronics,Headphones,8,3811.99,30495.92,Consumer
+1597,2025-10-10,East,Home,Mixer,5,4749.37,23746.85,Corporate
+1243,2025-10-11,East,Electronics,Laptop,2,55337.13,110674.26,Small Business
+1369,2025-10-11,East,Electronics,Smartwatch,4,9387.82,37551.28,Consumer
+1026,2025-10-12,West,Home,Air Fryer,7,5547.41,38831.87,Corporate
+1182,2025-10-12,East,Electronics,Laptop,4,50669.99,202679.96,Corporate
+1442,2025-10-12,East,Home,Mixer,1,4370.17,4370.17,Consumer
+1516,2025-10-12,West,Fashion,Sneakers,7,3097.66,21683.62,Consumer
+1600,2025-10-15,South,Electronics,Laptop,7,58708.19,410957.33,Consumer
+1013,2025-10-16,North,Fashion,Jacket,5,5085.02,25425.1,Corporate
+1039,2025-10-16,South,Electronics,Smartwatch,7,9787.44,68512.08,Consumer
+1121,2025-10-16,South,Home,Mixer,8,4218.58,33748.64,Corporate
+1166,2025-10-16,West,Electronics,Laptop,5,52087.76,260438.8,Corporate
+1291,2025-10-16,East,Electronics,Laptop,7,55739.02,390173.14,Corporate
+1452,2025-10-16,South,Electronics,Headphones,6,3308.63,19851.78,Small Business
+1509,2025-10-16,South,Home,Lamp,5,1133.09,5665.45,Small Business
+1173,2025-10-17,North,Fashion,Jacket,3,4626.31,13878.93,Consumer
+1286,2025-10-17,East,Electronics,Headphones,6,3769.57,22617.42,Small Business
+1384,2025-10-17,North,Electronics,Headphones,2,3237.86,6475.72,Small Business
+1592,2025-10-19,West,Electronics,Laptop,6,50013.4,300080.4,Small Business
+1346,2025-10-20,North,Fashion,Sneakers,6,3405.56,20433.36,Corporate
+1428,2025-10-22,West,Fashion,Jacket,5,4862.42,24312.1,Corporate
+1045,2025-10-24,East,Electronics,Headphones,4,3539.53,14158.12,Consumer
+1226,2025-10-24,South,Fashion,Backpack,7,1771.62,12401.34,Small Business
+1414,2025-10-24,South,Home,Lamp,6,1247.85,7487.1,Consumer
+1099,2025-10-25,East,Home,Air Fryer,5,6173.39,30866.95,Consumer
+1216,2025-10-25,North,Electronics,Smartwatch,8,9455.38,75643.04,Small Business
+1320,2025-10-25,North,Fashion,Jacket,4,4599.88,18399.52,Corporate
+1133,2025-10-26,North,Electronics,Smartwatch,6,9803.68,58822.08,Consumer
+1146,2025-10-27,North,Electronics,Laptop,7,51635.78,361450.46,Small Business
+1292,2025-10-27,East,Electronics,Headphones,5,3824.43,19122.15,Corporate
+1353,2025-10-27,South,Home,Air Fryer,5,6550.52,32752.6,Consumer
+1229,2025-10-28,South,Home,Mixer,6,4516.43,27098.58,Consumer
+1264,2025-11-01,South,Home,Mixer,5,4834.73,24173.65,Small Business
+1331,2025-11-01,South,Home,Lamp,3,1106.17,3318.51,Corporate
+1502,2025-11-01,East,Home,Mixer,5,4597.05,22985.25,Consumer
+1168,2025-11-02,North,Fashion,Backpack,3,1849.12,5547.36,Small Business
+1537,2025-11-02,North,Fashion,Backpack,9,1733.14,15598.26,Small Business
+1582,2025-11-02,South,Electronics,Smartwatch,7,9581.29,67069.03,Corporate
+1014,2025-11-03,East,Home,Lamp,4,1255.48,5021.92,Corporate
+1252,2025-11-03,North,Home,Air Fryer,2,6164.45,12328.9,Small Business
+1594,2025-11-03,West,Fashion,Jacket,8,4933.86,39470.88,Small Business
+1040,2025-11-04,South,Electronics,Smartwatch,8,9449.09,75592.72,Consumer
+1299,2025-11-04,East,Fashion,Jacket,7,4630.96,32416.72,Consumer
+1370,2025-11-04,South,Electronics,Headphones,8,3194.12,25552.96,Small Business
+1540,2025-11-04,North,Electronics,Headphones,4,3245.9,12983.6,Consumer
+1239,2025-11-05,South,Home,Lamp,6,1165.14,6990.84,Small Business
+1233,2025-11-06,North,Home,Mixer,6,4512.41,27074.46,Small Business
+1277,2025-11-06,West,Electronics,Headphones,9,3711.29,33401.61,Corporate
+1149,2025-11-07,West,Fashion,Backpack,3,1914.78,5744.34,Consumer
+1457,2025-11-08,West,Home,Lamp,5,1289.49,6447.45,Consumer
+1508,2025-11-08,East,Fashion,Backpack,8,1895.54,15164.32,Small Business
+1101,2025-11-09,East,Fashion,Backpack,7,1856.16,12993.12,Small Business
+1174,2025-11-09,West,Home,Mixer,7,4345.04,30415.28,Corporate
+1486,2025-11-09,West,Home,Air Fryer,4,6455.3,25821.2,Small Business
+1404,2025-11-10,West,Electronics,Laptop,5,51002.09,255010.45,Consumer
+1458,2025-11-11,South,Fashion,Jacket,5,4803.58,24017.9,Corporate
+1015,2025-11-12,East,Fashion,Jacket,2,5223.02,10446.04,Small Business
+1119,2025-11-13,East,Home,Air Fryer,2,5408.1,10816.2,Consumer
+1077,2025-11-14,South,Fashion,Backpack,6,1872.38,11234.28,Small Business
+1118,2025-11-14,North,Home,Mixer,5,4254.11,21270.55,Small Business
+1511,2025-11-15,North,Electronics,Laptop,4,56545.78,226183.12,Corporate
+1589,2025-11-16,North,Fashion,Sneakers,4,3112.78,12451.12,Small Business
+1090,2025-11-17,East,Electronics,Smartwatch,4,9696.35,38785.4,Corporate
+1194,2025-11-18,East,Electronics,Headphones,8,3455.24,27641.92,Small Business
+1334,2025-11-18,East,Fashion,Jacket,1,4916.41,4916.41,Small Business
+1366,2025-11-18,South,Fashion,Jacket,8,5277.23,42217.84,Small Business
+1496,2025-11-18,North,Electronics,Laptop,4,56465.21,225860.84,Corporate
+1363,2025-11-19,North,Electronics,Laptop,8,50672.82,405382.56,Consumer
+1566,2025-11-19,North,Electronics,Laptop,3,52073.1,156219.3,Consumer
+1574,2025-11-19,East,Fashion,Jacket,2,4737.91,9475.82,Consumer
+1201,2025-11-21,North,Electronics,Smartwatch,1,9354.61,9354.61,Small Business
+1448,2025-11-22,West,Electronics,Smartwatch,6,8806.62,52839.72,Small Business
+1078,2025-11-23,North,Fashion,Backpack,6,1702.78,10216.68,Consumer
+1197,2025-11-23,West,Electronics,Headphones,9,3739.06,33651.54,Small Business
+1262,2025-11-23,North,Electronics,Smartwatch,7,9173.35,64213.45,Consumer
+1347,2025-11-23,North,Fashion,Backpack,2,1768.69,3537.38,Corporate
+1476,2025-11-25,West,Fashion,Jacket,7,5258.29,36808.03,Corporate
+1573,2025-11-25,East,Electronics,Headphones,8,3497.36,27978.88,Consumer
+1144,2025-11-26,North,Fashion,Sneakers,1,3298.13,3298.13,Consumer
+1513,2025-11-26,West,Home,Air Fryer,5,6025.62,30128.1,Corporate
+1069,2025-11-27,East,Electronics,Laptop,5,59075.92,295379.6,Small Business
+1179,2025-11-28,East,Home,Air Fryer,5,6514.15,32570.75,Small Business
+1533,2025-11-28,West,Home,Air Fryer,3,6066.83,18200.49,Corporate
+1469,2025-12-01,East,Home,Air Fryer,6,5983.59,35901.54,Consumer
+1394,2025-12-02,South,Electronics,Headphones,5,3367.64,16838.2,Small Business
+1397,2025-12-02,North,Fashion,Backpack,2,1865.18,3730.36,Corporate
+1576,2025-12-02,West,Fashion,Backpack,4,1858.9,7435.6,Small Business
+1386,2025-12-03,South,Electronics,Headphones,6,3273.93,19643.58,Corporate
+1398,2025-12-03,West,Electronics,Headphones,4,3636.27,14545.08,Small Business
+1548,2025-12-03,South,Fashion,Backpack,2,1787.2,3574.4,Corporate
+1176,2025-12-04,West,Fashion,Backpack,3,1977.46,5932.38,Small Business
+1184,2025-12-05,South,Electronics,Laptop,4,50553.85,202215.4,Small Business
+1220,2025-12-05,East,Fashion,Sneakers,2,3342.82,6685.64,Consumer
+1302,2025-12-05,West,Fashion,Jacket,4,5239.64,20958.56,Consumer
+1345,2025-12-05,East,Electronics,Smartwatch,4,8706.63,34826.52,Consumer
+1406,2025-12-05,East,Home,Mixer,5,4556.94,22784.7,Small Business
+1439,2025-12-05,North,Home,Mixer,4,4867.68,19470.72,Small Business
+1480,2025-12-05,South,Fashion,Jacket,2,5156.0,10312.0,Small Business
+1301,2025-12-07,South,Electronics,Headphones,1,3259.87,3259.87,Consumer
+1323,2025-12-07,West,Electronics,Smartwatch,3,8131.84,24395.52,Small Business
+1401,2025-12-07,South,Electronics,Smartwatch,4,9311.62,37246.48,Corporate
+1171,2025-12-08,East,Electronics,Smartwatch,1,9599.46,9599.46,Consumer
+1219,2025-12-08,East,Home,Lamp,5,1125.98,5629.9,Small Business
+1238,2025-12-08,West,Fashion,Backpack,2,1747.13,3494.26,Corporate
+1481,2025-12-08,West,Electronics,Headphones,4,3837.63,15350.52,Consumer
+1152,2025-12-09,East,Electronics,Headphones,4,3841.77,15367.08,Corporate
+1383,2025-12-09,East,Fashion,Sneakers,5,3455.76,17278.8,Small Business
+1196,2025-12-11,East,Electronics,Laptop,2,59181.81,118363.62,Small Business
+1253,2025-12-11,West,Electronics,Smartwatch,1,9019.13,9019.13,Consumer
+1125,2025-12-13,West,Home,Lamp,3,1316.4,3949.2,Consumer
+1419,2025-12-13,West,Fashion,Backpack,1,1960.18,1960.18,Corporate
+1254,2025-12-14,North,Electronics,Laptop,6,50895.92,305375.52,Small Business
+1010,2025-12-15,North,Home,Air Fryer,3,6130.75,18392.25,Consumer
+1134,2025-12-15,West,Electronics,Headphones,4,3702.86,14811.44,Corporate
+1391,2025-12-15,West,Fashion,Backpack,2,1979.98,3959.96,Corporate
+1430,2025-12-15,East,Electronics,Smartwatch,6,8253.37,49520.22,Small Business
+1129,2025-12-16,South,Home,Air Fryer,1,6157.99,6157.99,Small Business
+1273,2025-12-16,East,Fashion,Backpack,4,1861.03,7444.12,Consumer
+1359,2025-12-17,South,Fashion,Jacket,6,5103.25,30619.5,Corporate
+1153,2025-12-19,North,Electronics,Headphones,3,3439.86,10319.58,Corporate
+1251,2025-12-19,West,Home,Air Fryer,4,6198.36,24793.44,Corporate
+1033,2025-12-20,East,Home,Mixer,3,4452.5,13357.5,Corporate
+1275,2025-12-20,West,Home,Air Fryer,2,6549.24,13098.48,Small Business
+1067,2025-12-21,East,Electronics,Smartwatch,2,8828.46,17656.92,Consumer
+1235,2025-12-22,North,Home,Lamp,3,1219.24,3657.72,Consumer
+1132,2025-12-23,East,Electronics,Headphones,6,3371.54,20229.24,Corporate
+1170,2025-12-23,West,Electronics,Smartwatch,1,8448.67,8448.67,Corporate
+1228,2025-12-23,West,Electronics,Headphones,6,3259.52,19557.12,Corporate
+1364,2025-12-23,East,Electronics,Headphones,5,3152.74,15763.7,Corporate
+1009,2025-12-25,East,Electronics,Laptop,2,50400.41,100800.82,Small Business
+1036,2025-12-25,South,Electronics,Headphones,2,3484.62,6969.24,Corporate
+1218,2025-12-25,South,Home,Air Fryer,3,6095.0,18285.0,Corporate
+1446,2025-12-25,North,Home,Lamp,3,1307.7,3923.1,Consumer
+1160,2025-12-27,South,Fashion,Backpack,2,1850.52,3701.04,Small Business
+1402,2025-12-27,South,Electronics,Laptop,5,52373.17,261865.85,Small Business
+1272,2025-12-28,North,Fashion,Backpack,2,1882.7,3765.4,Corporate
+1351,2025-12-28,East,Home,Mixer,4,4392.61,17570.44,Consumer
+1463,2025-12-28,East,Fashion,Jacket,1,5125.04,5125.04,Consumer
