@@ -5,3 +5,4 @@ duckdb>=1.0
 pandas>=2.2
 python-multipart>=0.0.9
 openai>=1.50
+streamlit>=1.40
